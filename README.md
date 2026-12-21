@@ -4,7 +4,7 @@
 - 💞️ I’m looking to collaborate on ... Helping me navigate GITHUB
 - 📫 How to reach me ... N/a atm
 - 😄 Pronouns: ...Your awesomeness
-- ⚡ Fun fact: ... I am a biomedical engineer... e
+- ⚡ Fun fact: ... I am a biomedical engineer... 
 
 <!---
 MDMichaelMD/MDMichaelMD is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
